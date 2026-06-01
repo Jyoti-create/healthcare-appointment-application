@@ -1,0 +1,20 @@
+package in.jyotirani.HealthcareAppointmentApplication.enums;
+
+public enum Specialization {
+
+    GENERAL_PHYSICIAN,
+    CARDIOLOGIST,
+    DERMATOLOGIST,
+    NEUROLOGIST,
+    ORTHOPEDIST,
+    PEDIATRICIAN,
+    PSYCHIATRIST,
+    GYNECOLOGIST,
+    OPHTHALMOLOGIST,
+    ENT_SPECIALIST,
+    DENTIST,
+    RADIOLOGIST,
+    ONCOLOGIST,
+    UROLOGIST,
+    ENDOCRINOLOGIST
+}
