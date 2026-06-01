@@ -73,3 +73,5 @@ src/main/resources/application.properties
 .env
 *.log
 logs/
+
+src/main/resources/application.yaml
